@@ -1,0 +1,45 @@
+The five points were labeled as “1” (Extremely disagree), “2” (Disagree), “3”(Neutral), “4” (Agree), and “5” (Extremely agree) respectively.
+
+*Information Seeking
+1: I post on Weibo to obtain useful information from other’s feedback
+2: I post on Weibo to get others opinions from their feedback
+3: I post on Weibo to learn more about news
+
+*Entertainment
+4: I post on Weibo to pass my time
+5: I post on Weibo to combat boredom
+6: I post on Weibo to get relaxed
+
+*Socializing
+7: I post on Weibo to interact with people
+8: I post on Weibo to exchange ideas with others
+9: I post on Weibo to keep in touch with my friends
+
+*Status seeking
+10: I post on Weibo to be perceived as sociable
+11: I post on Weibo to be perceived as valuable
+12: I post on Weibo to be perceived as knowledgeable
+
+*Attitude toward behavior
+13: For me, posting on Weibo is: (1—Bad to 5—Good) 
+14: For me, posting on Weibo is: (1—foolish to 5—Wise) 
+15: For me, posting on Weibo is: (1—harmful to 5—beneficial)
+
+*Subjective norms
+16: My friends would think I should post on Weibo
+17: My family would think I should post on Weibo
+18: The people who are important to me would think I should post on Weibo
+
+*Perceived behavioral control
+19: It is easy for me to post on Weibo
+20:I am confident enough to post on Weibo
+21:I have time, resources, and knowledge to post on Weibo
+
+*Behavioral intentions
+22: I intend to post on Weibo in future
+23: I am willing to post on Weibo
+
+*Actual behavior
+24: Previously, I chose to post on Weibo
+25: Previously, I had posted on Weibo
+
